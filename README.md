@@ -93,14 +93,14 @@ This project was first built from scratch (no frameworks), then converted to Lan
 
 ```mermaid
 flowchart LR
-    subgraph Before -- Manual
+    subgraph "Before (Manual)"
         A1[pathlib + loop] --> B1[Custom splitter]
         B1 --> C1[SentenceTransformer.encode]
         C1 --> D1[chromadb.PersistentClient]
         D1 --> E1[Manual retrieve + generate]
     end
 
-    subgraph After -- LangChain
+    subgraph "After (LangChain)"
         A2[DirectoryLoader] --> B2[RecursiveCharacterTextSplitter]
         B2 --> C2[HuggingFaceEmbeddings]
         C2 --> D2[Chroma.from_documents]
