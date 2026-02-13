@@ -1,0 +1,30 @@
+League of Legends — Full Game Overview (Updated 2025)
+
+League of Legends (LoL) is a free-to-play multiplayer online battle arena (MOBA) game developed and published by Riot Games. Originally released on October 27, 2009, it has grown into one of the most played and watched games in the world, with over 150 million monthly active players as of 2024.
+
+How a Game Works:
+Two teams of five players each compete on a map called Summoner's Rift. The goal is to destroy the opposing team's Nexus, a large crystal structure at the heart of their base. Before reaching the Nexus, teams must fight through defensive turrets, inhibitors, and the enemy team.
+
+The Map — Summoner's Rift:
+Summoner's Rift has three lanes: top lane, mid lane, and bot lane. Between the lanes is the jungle, a forested area filled with neutral monster camps. The river runs diagonally through the middle of the map, separating the two team territories and containing important objective pits.
+
+Top lane is the longest lane and is located in the upper part of the map. It is an isolated solo lane, making it ideal for durable fighters and tanks. Mid lane is the shortest lane in the center of the map. Because of its central location, mid laners can quickly roam to help either side lane. Bot lane is where the ADC (marksman) and support play together as a duo. The jungle connects all three lanes and contains camps like Red Buff (Red Brambleback), Blue Buff (Blue Sentinel), Gromp, Wolves, Raptors, and Krugs.
+
+Game Phases:
+Early Game (0-14 minutes): Players farm minions for gold, trade in lane, and the jungler ganks lanes. First dragon and Void Grubs are contested. Laning phase is focused on building a gold and experience lead.
+
+Mid Game (14-25 minutes): Outer turrets start falling, teams group for objectives like Rift Herald, dragons, and mid-lane control. Picks and skirmishes happen frequently. Vision control becomes critical around objectives.
+
+Late Game (25+ minutes): Full team fights decide the game. Baron Nashor becomes the primary objective. One lost team fight can lead to a game-ending push. ADCs and scaling champions reach their power spikes.
+
+Gold and Experience:
+Players earn gold by killing minions (last-hitting), destroying turrets, killing enemy champions, and taking objectives. Gold is spent on items at the shop in the fountain. Experience (XP) is earned by being near dying minions and monsters. Champions level from 1 to 18, unlocking and upgrading their four abilities plus a passive. The ultimate ability (R) unlocks at level 6 and is usually the champion's strongest ability.
+
+Champion Select:
+Before each game, teams go through champion select (also called draft or champ select). In ranked and competitive play, teams alternate banning champions (5 bans per team, 10 total) and then picking their champions. Each champion can only be played by one player in the game. Players can trade champions with teammates. Team composition matters — a good team usually has a mix of damage types (physical and magic), crowd control, tankiness, and utility.
+
+Summoner's Rift Terrain Features:
+The map includes bushes that grant invisibility to champions standing inside them (enemies must have vision inside the bush to see them). Blast cones knock nearby champions away when attacked, providing escapes or engaging opportunities. Scryer's Bloom reveals a cone-shaped area and any wards or champions within it. Honey Fruit drops healing fruits that slow you briefly when picked up.
+
+Surrender:
+Teams can vote to surrender starting at 15 minutes (requires unanimous vote) or at 20 minutes (requires 4 out of 5 votes). If a team is losing badly, surrendering saves time rather than playing out a nearly unwinnable game.

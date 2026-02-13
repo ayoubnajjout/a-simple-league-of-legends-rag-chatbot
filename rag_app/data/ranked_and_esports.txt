@@ -1,0 +1,118 @@
+League of Legends — Ranked System, Competitive, and Esports (Season 2025)
+
+RANKED SYSTEM:
+
+Ranked is the competitive queue where your performance is tracked and you are assigned a rank. You must be level 30 and own at least 20 champions to play ranked. Ranked has both Solo/Duo Queue (play alone or with one friend) and Flex Queue (play with any number of friends 1-5).
+
+RANKED TIERS (from lowest to highest):
+1. Iron (IV, III, II, I) — Absolute beginners, roughly bottom 5% of players
+2. Bronze (IV, III, II, I) — New or casual players, roughly bottom 20%
+3. Silver (IV, III, II, I) — Average skill level, roughly 30% of players
+4. Gold (IV, III, II, I) — Above average, roughly 20% of players
+5. Platinum (IV, III, II, I) — Skilled players, roughly top 15%
+6. Emerald (IV, III, II, I) — Added in Season 2023 between Platinum and Diamond. High skill, roughly top 8%
+7. Diamond (IV, III, II, I) — Expert players, roughly top 2%
+8. Master — Top 0.5%, no divisions. Uses LP as a ladder
+9. Grandmaster — Top 700 players per region (approximately). Must maintain LP above a threshold
+10. Challenger — Top 300 players per region (approximately). The absolute best. Updated daily
+
+Each tier has 4 divisions (IV being the lowest, I being the highest) except Master, Grandmaster, and Challenger which have no divisions.
+
+LEAGUE POINTS (LP):
+You gain LP for winning and lose LP for losing ranked games. The amount varies based on your MMR (matchmaking rating, a hidden skill number). Typically you gain 20-25 LP per win and lose a similar amount.
+
+To move up from one division to the next (e.g., Gold III to Gold II), you need to reach 100 LP and then win a promotion series (Bo3 — best of 3 games). To promote from one tier to another (e.g., Gold I to Platinum IV), you need to win a Bo5 (best of 5) series. However, Riot has modified this system over the years and promotion series between divisions were removed — you now promote immediately upon reaching 100 LP within a tier. Promotion series still exist between tiers.
+
+SPLIT SYSTEM:
+Season 2025 uses a Split system. The ranked season is divided into multiple splits (usually 2-3 per year). At the end of each split, your rank may reset partially (usually drops a few divisions) and you play placement matches again. Each split has its own rewards (champion skins, chromas, emblems). The Ranked reward skin for the year is typically given to Gold and above players.
+
+PLACEMENT MATCHES:
+When you first start ranked or at the beginning of a new split, you play placement matches (usually 5-10 games). These have increased LP gains to quickly sort you into the correct rank.
+
+RANKED RESTRICTIONS AND DODGING:
+Dodging (leaving champion select) incurs LP penalties and time penalties. First dodge: -3 LP and 6 minute lockout. Second dodge: -10 LP and 30 minute lockout. Third and beyond: -10 LP and 12 hour lockout. Excessive dodging has been increasingly penalized.
+
+AFK and leaving games results in LP penalties, queue lockouts, and eventually temporary bans. Riot's behavioral system also tracks toxicity, and players can be chat restricted, ranked restricted, or banned for negative behavior.
+
+COMPETITIVE PLAY AND ESPORTS:
+
+League of Legends is one of the biggest esports in the world, with millions of viewers watching professional matches. The competitive scene is organized into regional leagues and international tournaments.
+
+MAJOR REGIONAL LEAGUES:
+
+LCK (League of Legends Champions Korea): The Korean league, widely considered the strongest region. Teams play in Seoul. The LCK has produced the most World Championship winners. Top teams include:
+- T1 (formerly SK Telecom T1): The most successful team in LoL history. Home of Faker (Lee Sang-hyeok), the greatest LoL player of all time. Won Worlds in 2013, 2015, 2016, and 2023. Faker has been playing professionally since 2013 and is known for his mid lane mastery.
+- Gen.G: Consistently top-tier, won Worlds 2024 with star mid laner Chovy. Gen.G was runner-up multiple times before winning.
+- DRX: Won Worlds 2022 as a lower-seeded team in a cinematic underdog run, with Deft finally winning a championship.
+- DAMWON Gaming (now Dplus KIA/DK): Won Worlds 2020 with ShowMaker and Canyon dominating. 
+- Hanwha Life Esports (HLE): Rising power, finalist at Worlds 2024.
+- KT Rolster, Nongshim RedForce, Kwangdong Freecs: Other notable LCK teams.
+
+LPL (League of Legends Pro League): The Chinese league, the largest competitive league by number of teams (17 teams). Known for aggressive, high-kill gameplay. Top teams include:
+- EDward Gaming (EDG): Won Worlds 2021, beating DK in a five-game final.
+- Royal Never Give Up (RNG): Multiple Worlds finalists. Home to legendary ADC Uzi (retired), who many consider the best ADC ever despite never winning Worlds. Won MSI multiple times.
+- JDG (JD Gaming): Won MSI 2023 and was a dominant force, featuring Ruler and Knight.
+- Bilibili Gaming (BLG): Rising force with international ambitions.
+- Weibo Gaming (WBG): Formerly Suning (Worlds 2020 finalist). TheShy, famous for his Worlds 2018 performance on Invictus Gaming, played here.
+- Invictus Gaming (IG): Won Worlds 2018, the first Chinese team to win since Season 1.
+- FunPlus Phoenix (FPX): Won Worlds 2019 with DoinB's unique roaming mid lane style.
+- Top Esports (TES): Consistently competitive with star ADC JackeyLove (former Worlds winner with IG).
+
+LEC (League of Legends EMEA Championship): The European league, rebranded from EU LCS. Known for creative strategies and strong mid laners. Top teams include:
+- G2 Esports: The European dynasty. Won MSI 2019 and made Worlds finals 2019. Caps (mid laner) and Jankos (jungler) were legendary. Known for their unique playstyle and ability to compete with Korean/Chinese teams.
+- Fnatic: One of the oldest esports organizations. Won Worlds Season 1 (2011). Has consistently been competitive. Featured legendary players like xPeke, Rekkles, and Caps (before he moved to G2).
+- MAD Lions: Won LEC multiple times and performed well internationally.
+- Team Vitality, Rogue, SK Gaming, Misfits: Other notable European teams.
+
+LCS (League of Legends Championship Series): The North American league. Has historically been the weakest major region but still produces exciting competition. Notable teams:
+- Team Liquid: Dominated NA with CoreJJ and multiple star players.
+- Cloud9: The most internationally successful NA team, known for strong Worlds performances.
+- TSM (Team SoloMid): Former NA dynasty, founded by Reginald. Bjergsen was their star mid laner for years.
+- 100 Thieves, FlyQuest, Evil Geniuses: Other competitive NA teams.
+- Note: The LCS has undergone format changes in recent years, with discussions about league sustainability and competition.
+
+MINOR REGIONS:
+- PCS (Pacific Championship Series): Southeast Asia and Taiwan/Hong Kong. Flash Wolves and PSG Talon are notable teams.
+- VCS (Vietnam Championship Series): Vietnam. GAM Esports and Saigon Buffalo are popular.
+- CBLOL (Campeonato Brasileiro): Brazil. LOUD and paiN Gaming are top teams.
+- LJL (League of Legends Japan League): Japan. DetonatioN FocusMe is the most successful.
+- LCO (League of Legends Circuit Oceania): Australia/Oceania.
+- TCL (Turkish Championship League): Turkey. SuperMassive is historically strong.
+
+INTERNATIONAL TOURNAMENTS:
+
+Worlds (World Championship):
+The biggest tournament in LoL esports, held every year in October-November. Teams from all regions qualify through their regional leagues (top teams from each major region get spots, minor regions compete in Play-In stage).
+
+Format (recent years): Play-In Stage → Swiss Stage → Knockout Stage (Bo5 bracket). The bracket stage features best-of-5 elimination matches. The Grand Finals is the most watched esports event of the year, often drawing 5+ million peak concurrent viewers.
+
+Worlds History:
+- Season 1 (2011): Fnatic won — held at DreamHack Sweden, small tournament
+- Season 2 (2012): Taipei Assassins (TPA) won — upset victory, defeating Korean favorites
+- Season 3 (2013): SK Telecom T1 won — Faker's first championship, beginning of a dynasty
+- Season 4 (2014): Samsung White won — dominant Korean team, considered one of the best teams ever
+- Season 5 (2015): SKT won — Faker's second Worlds, MaRin MVP
+- Season 6 (2016): SKT won — three-peat for Faker, cemented as GOAT
+- Season 7 (2017): Samsung Galaxy won — beat SKT in finals, ending the dynasty
+- Season 8 (2018): Invictus Gaming won — first LPL title, TheShy dominated
+- Season 9 (2019): FunPlus Phoenix won — DoinB's unique style
+- Season 10 (2020): DAMWON Gaming won — Canyon and ShowMaker breakthrough
+- Season 11 (2021): EDward Gaming won — Viper carried, beat DK in 5 games
+- Season 12 (2022): DRX won — Deft's fairy tale ending, beat T1 in 5 games
+- Season 13 (2023): T1 won — Faker's 4th title at age 27, cemented as undisputed GOAT. Gumayusi, Keria, Zeus, Oner all performed.
+- Season 14 (2024): Gen.G won — Chovy finally won his first Worlds title after years of being considered the best player without a trophy.
+
+MSI (Mid-Season Invitational):
+A tournament held mid-year featuring the top team from each major region (plus qualifying minor region teams). Smaller than Worlds but still prestigious. Notable MSI champions include RNG (multiple times), G2 Esports (2019), DK (2021), JDG (2023), Gen.G (2024).
+
+LEGENDARY PLAYERS:
+- Faker (T1, Mid): Real name Lee Sang-hyeok. The undisputed GOAT of LoL. 4 Worlds titles. Known for incredible mechanics, clutch plays, and longevity. His Zed vs Zed outplay against Ryu is the most famous play in LoL history. Has been the face of LoL esports since 2013.
+- Chovy (Gen.G, Mid): Known for his insane laning prowess and CS records. Often leads the league in CS/min. Finally won Worlds 2024 after being considered the "best player without a trophy" for years.
+- Deft (DRX/retired, ADC): Real name Kim Hyuk-kyu. Won Worlds 2022 in an emotional underdog run. One of the longest-tenured Korean pros.
+- Uzi (RNG/retired, ADC): Real name Jian Zi-Hao. Two-time Worlds finalist (2013, 2014) and MSI champion. Considered the most mechanically gifted ADC player ever, but never won Worlds. Retired due to health issues.
+- Caps (G2/Fnatic, Mid): The best Western player in LoL history. Made two Worlds finals (2018 with Fnatic, 2019 with G2). Known for his aggressive, coin-flip playstyle — "Claps" when he's doing well, "Craps" when he's not.
+- Ruler (JDG/Gen.G, ADC): Won Worlds 2017 with Samsung Galaxy. Famous for his Varus play in the finals. Later moved to China's LPL.
+- TheShy (Multiple LPL teams, Top): Won Worlds 2018 with IG. Known for his incredibly aggressive laning and mechanical outplays. His Fiora and Jayce play changed how top lane was played.
+- Canyon (DK, Jungle): Won Worlds 2020. Considered the best jungler in the world for multiple years. Known for his pathing intelligence and carry champions.
+- ShowMaker (DK, Mid): Won Worlds 2020 alongside Canyon. One of the most versatile mid laners.
+- Keria (T1, Support): Considered the best support player in the world in recent years. Known for his incredible champion pool and playmaking on champions like Thresh and Renata Glasc.

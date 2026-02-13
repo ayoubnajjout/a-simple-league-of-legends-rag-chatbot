@@ -1,0 +1,34 @@
+League of Legends — Season 2025 Changes and Updates
+
+Season 2025 Start:
+Season 2025 (also called Season 15) began in January 2025 with major gameplay changes. It is one of the biggest preseason overhauls in League history.
+
+New Champion — Ambessa Medarda (Released November 2024):
+Ambessa is a top lane fighter and Noxian warlord. She is the mother of Mel Medarda from the Arcane TV show. Ambessa is a high-mobility bruiser who dashes constantly during combat. Her passive, Drakehound's Step, lets her dash after using abilities. She excels at diving into the enemy team and dealing sustained damage. She is classified as a fighter/skirmisher and is typically played in the top lane.
+
+New Champion — Mel Medarda (Released 2025):
+Mel is a mid lane mage from the Arcane TV series. She wields light-based magic and specializes in zone control and team fight utility. Her abilities revolve around creating fields of light that empower allies and damage enemies.
+
+New Champion — Smolder (Released January 2024):
+Smolder, the Fiery Fledgling, is a baby dragon ADC champion. He has an infinite scaling mechanic on his Q ability, Super Scorcher Breath. Every time he hits an enemy champion with an ability, he gains a stack. At 25 stacks, his Q applies a burn. At 125 stacks, it explodes in an area. At 225 stacks, it sends a massive dragon flying forward. Smolder is weak early but becomes one of the strongest late-game carries due to his scaling.
+
+New Champion — Aurora (Released July 2024):
+Aurora is a mage who can be played in the mid lane or top lane. She is a Vastayan bunny from the Freljord. Her kit revolves around entering a spirit realm. Her ultimate, Between Worlds, creates a large area where enemies inside are pushed toward the center. She has a hop ability, stealth via her spirit form, and good burst damage.
+
+New Champion — Briar (Released September 2023):
+Briar is a jungle champion who is a vampire from Noxus. She has no health regeneration naturally but heals by attacking enemies. Her W, Blood Frenzy, puts her in a berserk state where she attacks the nearest enemy uncontrollably. Her ultimate, Certain Death, launches her across the entire map to chase down a target. She is very feast-or-famine — either she snowballs and destroys or falls behind.
+
+Atakhan, the World Ender Boss (New in Season 2025):
+Atakhan is a massive boss monster added in Season 2025. He spawns on one side of the map and is a PvE objective similar to Baron and Dragon but with unique mechanics. Atakhan comes in two forms depending on how much fighting has happened in the game. In his Ruinous form (less kills in the game), he provides a more utility-focused buff. In his Voracious form (more kills), he provides a more combat-oriented buff. Atakhan appears around 20 minutes and is meant to create an alternative objective to Baron Nashor, adding strategic variety.
+
+Rift Herald and Void Grubs Changes:
+In Season 2024, Void Grubs replaced the first Rift Herald spawn. Void Grubs are small monsters that spawn at 5 minutes in the Baron pit. They come in groups — first 3 spawn at 5:00, then 3 more at 7:00. Killing them grants stacking Voidmite buffs that summon voidmites to help attack turrets. Getting all 6 grubs gives a strong turret-pushing advantage. Rift Herald now spawns once at 14:00 after the grubs are done.
+
+Map Changes in Season 2025:
+The map received visual updates and some terrain adjustments. New wall placements near the jungle entries create different gank angles. The overall aesthetic was updated to feel more immersive.
+
+Item Rework (Season 2024 into 2025):
+Mythic items were removed in Season 2024. Previously, players had to buy one Mythic item that boosted all other Legendary items. Now, all items are equal in status and players can buy them in any order, giving more build flexibility. Several new items were introduced and existing items were reworked. Stormsurge, Hollow Radiance, and Opportunity are examples of items added during the rework.
+
+Ranked Season Changes:
+The ranked system was restructured with a split-based format. Each season has multiple splits with separate rewards. Players earn split points through ranked games to unlock cosmetics. The Emerald tier was added in Season 2024 between Platinum and Diamond to create a smoother skill distribution at higher ranks.

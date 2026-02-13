@@ -1,0 +1,145 @@
+League of Legends — Runes and Summoner Spells (Season 2025)
+
+RUNE SYSTEM OVERVIEW:
+Before each game during champion select, you choose a set of Runes that give your champion special effects and stats. You select one primary rune tree (which gives you 1 Keystone + 3 minor runes) and one secondary rune tree (which gives you 2 minor runes). You also select 3 stat shards for small stat bonuses.
+
+Runes are free and can be changed every game. Choosing the right runes for your champion and matchup is important for optimal performance.
+
+THE 5 RUNE TREES:
+
+1. PRECISION — Focused on sustained damage and attack-based combat. Primarily for ADCs and auto-attack fighters.
+
+Keystones:
+- Press the Attack (PTA): After hitting an enemy champion with 3 consecutive auto attacks, the third attack deals bonus damage and the target becomes "exposed," taking increased damage from ALL sources for 6 seconds. Great for short trades and burst. Good on Lucian, Caitlyn, Jax.
+- Lethal Tempo: Auto attacks grant stacking attack speed (up to 6 stacks). At max stacks, you exceed the attack speed cap. This keystone was reworked multiple times. Best on hyper-carry ADCs like Jinx, Kog'Maw, and Vayne, and some fighters like Tryndamere.
+- Fleet Footwork: Auto attacks charge up an Energized attack that heals you and grants movement speed when it hits. The heal is small but provides sustain in lane. Good on ADCs who need to survive difficult lanes. Also used by some melee champions for sustain.
+- Conqueror: Abilities and auto attacks in combat stack Conqueror (up to 12 stacks for melee, 10 for ranged). Each stack gives adaptive force (AD or AP). At max stacks, you heal for a percentage of all damage dealt. The best keystone for extended fights. Core on bruisers like Riven, Aatrox, Darius, Irelia, and also used by some mages.
+
+Minor Runes:
+- Overheal: Excess healing becomes a shield.
+- Triumph: Takedowns restore health and grant bonus gold.
+- Presence of Mind: Takedowns restore mana or energy.
+- Legend: Alacrity: Gain permanent attack speed from takedowns.
+- Legend: Haste: Gain permanent ability haste from takedowns.
+- Legend: Bloodline: Gain permanent lifesteal from takedowns.
+- Coup de Grace: Deal bonus damage to enemies below 40% health.
+- Cut Down: Deal bonus damage to enemies with more max health than you.
+- Last Stand: Deal bonus damage when you are below 60% health.
+
+2. DOMINATION — Focused on burst damage and target access. Primarily for assassins and burst mages.
+
+Keystones:
+- Electrocute: Hitting an enemy with 3 separate attacks or abilities within 3 seconds deals bonus adaptive damage. The burst damage keystone. Core on burst assassins like Zed, Talon, LeBlanc, and burst mages like Syndra and Annie.
+- Dark Harvest: Damaging enemies below 50% health deals bonus damage and permanently stacks, increasing future damage. Weak early but scales infinitely. Used in ARAM frequently. On Summoner's Rift, used by champions who can consistently proc it in team fights.
+- Hail of Blades: Your first 3 auto attacks against champions have greatly increased attack speed (beyond the cap). Good for champions who want a quick burst of autos like Xin Zhao, Kai'Sa, and Vi.
+
+Minor Runes:
+- Cheap Shot: Damaging movement-impaired enemies deals bonus true damage.
+- Taste of Blood: Damaging an enemy champion heals you (cooldown-based).
+- Sudden Impact: After using a dash, blink, or stealth, gain bonus lethality and magic pen.
+- Zombie Ward: Enemy wards you kill turn into allied wards for a short duration.
+- Ghost Poro: Your wards leave behind a Ghost Poro when they expire, granting vision.
+- Eyeball Collection: Gain permanent adaptive force from champion takedowns.
+- Treasure Hunter: Gain bonus gold on your first unique champion takedown (resets each game).
+- Ingenious Hunter: Gain item ability haste (reduces active item cooldowns) from unique takedowns.
+- Relentless Hunter: Gain bonus out-of-combat movement speed from unique takedowns.
+- Ultimate Hunter: Gain Ultimate ability haste from unique takedowns.
+
+3. SORCERY — Focused on ability power, mana, and utility. Primarily for mages and ability-focused champions.
+
+Keystones:
+- Summon Aery: Your attacks and abilities send Aery to damage enemies or shield allies. Aery travels to the target and then returns to you before it can be used again. The poke/utility keystone. Great on enchanters (Lulu, Janna, Nami) for extra shielding and on poke mages for consistent damage.
+- Arcane Comet: Damaging an enemy with an ability launches a comet that deals damage. The comet can miss if the enemy dodges. Ability hits reduce the comet's cooldown. Good on champions with CC that makes the comet hard to dodge (Lux, Xerath, Vel'Koz).
+- Phase Rush: Hitting an enemy with 3 attacks or abilities within 4 seconds grants a massive burst of movement speed and slow resistance for 3 seconds. Good on champions who need to kite (Cassiopeia, Ryze) or stick to targets.
+
+Minor Runes:
+- Nullifying Orb: Gain a magic damage shield when taken to low health by magic damage.
+- Manaflow Band: Hitting enemies with abilities permanently increases your max mana (up to 250). Core on mana-hungry mages.
+- Nimbus Cloak: Using a Summoner Spell grants bonus movement speed.
+- Transcendence: Gain ability haste at levels 5 and 8. At level 11, ability takedowns reduce remaining ability cooldowns.
+- Celerity: Gain bonus movement speed and movement speed bonuses are increased.
+- Absolute Focus: Gain bonus adaptive force while above 70% health.
+- Scorch: Damaging an enemy champion sets them on fire for bonus damage. Small but consistent poke damage.
+- Gathering Storm: Gain increasing amounts of adaptive force every 10 minutes. Weak early but becomes very strong in long games (at 30 minutes, gives significant AD/AP).
+- Waterwalking: Gain bonus movement speed and adaptive force while in the river.
+
+4. RESOLVE — Focused on durability, crowd control, and tankiness. Primarily for tanks and supports.
+
+Keystones:
+- Grasp of the Undying: Every 4 seconds in combat, your next auto attack deals bonus magic damage (based on your max health), heals you, and permanently increases your max health by a small amount. The sustain/scaling tank keystone. Core on top lane tanks like Ornn, Shen, Cho'Gath, and tank supports like Thresh.
+- Aftershock: After immobilizing an enemy champion, gain massive bonus armor and MR for 2.5 seconds, then deal an AoE magic damage burst. The engage tank keystone. Core on champions who hard engage like Leona, Nautilus, Amumu, and Alistar.
+- Guardian: When you or a nearby ally take damage, both of you gain a shield and movement speed. The protective support keystone. Core on enchanters and tank supports who want to protect their ADC, like Braum, Thresh, and Taric.
+
+Minor Runes:
+- Demolish: Charge up a powerful attack against turrets that deals bonus damage based on your max health. Great for tanks who want to push turrets.
+- Font of Life: Impairing an enemy champion's movement marks them. Allies who attack marked enemies heal.
+- Shield Bash: After gaining a shield, your next auto attack deals bonus damage and you gain bonus armor/MR.
+- Conditioning: After 12 minutes, gain bonus armor and MR, plus increase your bonus armor and MR by a percentage.
+- Second Wind: After taking damage from an enemy champion, heal back a portion over time. Great against poke lanes.
+- Bone Plating: After being hit by an enemy champion, the next 3 instances of damage within a few seconds are reduced. Great against all-in champions. Countered by poking once and waiting.
+- Overgrowth: Permanently gain bonus max health whenever nearby minions or monsters die.
+- Revitalize: Heals and shields on low-health targets are increased.
+- Unflinching: Gain tenacity and slow resistance, increasing as you get lower in health.
+
+5. INSPIRATION — Focused on creative tools and rule-bending effects. A utility tree used by many different champion types.
+
+Keystones:
+- Glacial Augment: Immobilizing an enemy champion creates a zone of ice that slows all enemies in the area and reduces their damage. Great on supports and utility champions with CC (Senna, Sion support, Veigar).
+- Unsealed Spellbook: Swap one of your Summoner Spells to a different one during the game (on a cooldown). Each unique Summoner Spell you swap to reduces the cooldown. Extremely flexible and used in high-level play. Good on supports and tanks.
+- First Strike: If you damage an enemy champion before they damage you, you deal 7% bonus damage for the next 3 seconds and gain bonus gold based on bonus damage dealt. The gold-generation keystone. Good on poke champions and burst champions who can reliably strike first (Ezreal, Lux, Xerath, Zoe).
+
+Minor Runes:
+- Hextech Flashtraption: While Flash is on cooldown, you can use Hexflash (a channeled Flash with shorter range). Good for creative engages from bushes.
+- Magical Footwear: You receive free Slightly Magical Boots at 12 minutes (reduced by takedowns). Saves 300 gold but you cannot buy boots earlier.
+- Cash Back: Gain a percentage of gold back when purchasing items. A scaling rune for mid-to-late game.
+- Triple Tonic: Gain 3 free elixirs at specific time intervals. A niche rune.
+- Time Warp Tonic: Potions and biscuits grant immediate health/mana and movement speed. Good in lanes where sustain matters.
+- Biscuit Delivery: Receive free Total Biscuits of Everlasting Will at set intervals. They restore health and mana and permanently increase max mana. Great for lane sustain.
+- Cosmic Insight: Gain Summoner Spell haste and item haste. A universally useful rune.
+- Approach Velocity: Gain bonus movement speed toward impaired enemy champions. Good on champions who want to chase down targets.
+- Jack of All Trades: Gain bonus stats when you acquire different types of stats from items. Niche but can be strong on champions who build diverse stats.
+
+STAT SHARDS:
+You choose 3 stat shards from 3 rows:
+Row 1 (Offense): Adaptive Force, Attack Speed, or Ability Haste
+Row 2 (Flex): Adaptive Force, Movement Speed, or Health Scaling
+Row 3 (Defense): Health, Armor, or Magic Resist (choose based on lane opponent's damage type)
+
+COMMON RUNE SETUPS BY ROLE:
+- ADC: Lethal Tempo or Press the Attack (Precision) + Domination or Inspiration secondary
+- Mid Mage: Arcane Comet or First Strike (Sorcery/Inspiration) + Domination or Resolve secondary
+- Assassin: Electrocute (Domination) + Precision or Sorcery secondary
+- Tank Top: Grasp of the Undying (Resolve) + Domination or Inspiration secondary
+- Engage Support: Aftershock (Resolve) + Domination or Inspiration secondary
+- Enchanter Support: Summon Aery (Sorcery) or Guardian (Resolve) + Resolve or Inspiration secondary
+- Bruiser: Conqueror (Precision) + Resolve or Domination secondary
+- Jungle: Varies heavily by champion — Conqueror, Electrocute, Dark Harvest, or Phase Rush
+
+SUMMONER SPELLS:
+
+Summoner Spells are two powerful abilities you choose before the game. They are independent of your champion's kit and have long cooldowns.
+
+Flash (300 second cooldown / 5 minutes): Instantly teleport a short distance in the direction of your cursor. The most important Summoner Spell in the game — virtually every player takes it every game. It can be used offensively (Flash + engage ability) or defensively (Flash over a wall to escape). Not taking Flash is extremely rare and puts you at a significant disadvantage.
+
+Teleport (360 second cooldown / 6 minutes): After a 4 second channel, teleport to a friendly turret, minion, or ward. Before 14 minutes, Teleport can only target turrets (called Unleashed Teleport after 14 minutes, when it can target any friendly unit). Essential for top laners to return to lane quickly and join cross-map plays. Also used by some mid laners.
+
+Ignite (180 second cooldown / 3 minutes): Light an enemy champion on fire, dealing true damage over 5 seconds and reducing their healing by 50%. The aggressive kill-pressure spell. Taken by mid laners who want to fight, supports who want to be aggressive, and top lane fighters. The Grievous Wounds effect is crucial against healing champions.
+
+Heal (240 second cooldown / 4 minutes): Instantly heal yourself and a nearby ally for a moderate amount and grant both of you bonus movement speed for 1 second. The standard ADC Summoner Spell. Provides both survive and an escape tool with the speed boost.
+
+Exhaust (210 second cooldown / 3.5 minutes): Massively slow a target enemy champion and reduce their damage by 35% for 3 seconds. The anti-assassin/anti-carry spell. Taken by supports against burst damage threats. Also good against fed enemies.
+
+Barrier (180 second cooldown / 3 minutes): Gain a shield that lasts 2.5 seconds. Stronger than Heal for personal protection but doesn't help allies. Sometimes taken by mid laners or ADCs against burst-heavy opponents instead of Heal.
+
+Smite (90 second cooldown / 1.5 minutes): Deal true damage to a jungle monster or enemy minion. MANDATORY for junglers — you need Smite to buy jungle items and efficiently clear jungle camps. Smite also applies to epic monsters (Dragon, Baron) to help secure them (the last-hit with Smite is called "smiting" the objective). Smite upgrades during the game: at first, you can use it on champions too (dealing reduced damage and slowing them).
+
+Cleanse (210 second cooldown / 3.5 minutes): Remove all crowd control effects (except knockups and suppressions) and summoner spell debuffs. Grants brief tenacity afterward. Taken against teams with heavy CC, particularly point-and-click CC like Twisted Fate gold card, Malzahar ult (if used preemptively), or Ashe arrow.
+
+Ghost (210 second cooldown / 3.5 minutes): Gain a massive burst of movement speed that ramps up over 2 seconds and lasts 10 seconds. Also grants ghosting (walk through minions). Good on champions who need to run people down in extended fights (Darius, Hecarim, Singed, some ADCs). Some players take Ghost instead of Flash on specific champions.
+
+STANDARD SUMMONER SPELL COMBINATIONS BY ROLE:
+- Top Lane: Flash + Teleport (safe) or Flash + Ignite (aggressive)
+- Jungle: Flash + Smite (always)
+- Mid Lane: Flash + Ignite (aggressive) or Flash + Teleport (safe) or Flash + Barrier (vs burst) or Flash + Cleanse (vs heavy CC)
+- ADC (Bot Lane): Flash + Heal (standard) or Flash + Barrier (vs burst)
+- Support: Flash + Ignite (aggressive) or Flash + Exhaust (defensive)

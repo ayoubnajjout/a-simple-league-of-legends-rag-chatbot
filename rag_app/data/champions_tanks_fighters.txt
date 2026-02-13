@@ -1,0 +1,99 @@
+League of Legends — All Tanks and Fighters
+
+TANKS — Champions who absorb damage and initiate team fights.
+
+Alistar: A minotaur support tank. His Headbutt (W) knocks enemies back and Pulverize (Q) knocks them up. His combo (W into Q) is one of the most iconic engage combos. His ultimate, Unbreakable Will, massively reduces incoming damage. Played as support.
+
+Amumu: The Sad Mummy. A jungle tank with two charges of Bandage Toss (Q) that stuns and dashes to enemies. His ultimate, Curse of the Sad Mummy, stuns all nearby enemies in a large area, making him one of the best team fight initiators. His W deals percentage health damage in an aura around him.
+
+Cho'Gath: A void terror who grows in size by eating enemies. His ultimate, Feast, deals massive true damage and permanently increases his health and size when it kills a target. He can stack Feast infinitely on champions. His Q, Rupture, knocks up enemies in an area. Played top or mid.
+
+Dr. Mundo: The Madman of Zaun. A regeneration tank who throws cleavers (Q) for poke. His passive lets him resist the first immobilizing crowd control effect. His ultimate, Maximum Dosage, heals a massive percentage of his max health over several seconds. He builds full tank and is extremely hard to kill.
+
+Galio: A stone colossus anti-mage tank. His passive deals bonus magic damage in an area. His W, Shield of Durand, channels a taunt that forces nearby enemies to attack him. His ultimate, Hero's Entrance, is a global semi-global ability that lets him fly to an allied champion, knocking up enemies on arrival. Played mid or support.
+
+K'Sante: The Pride of Nazumah. A top lane tank released in 2022. He wields two defensive weapons called ntofos. His ultimate, All Out, transforms him from a tank into a skirmisher — he sheds his bonus resistances and converts them into attack damage. He dashes through a wall, dragging an enemy champion with him. In All Out form, he deals much more damage but is much squishier. A high-skill ceiling champion.
+
+Leona: A Solari warrior support tank and one of the most aggressive engage supports. Her passive, Sunlight, marks enemies hit by her abilities, and ally attacks consume the mark for bonus damage. Her Q, Shield of Daybreak, stuns on her next auto attack. Her E, Zenith Blade, is a skillshot that roots enemies and dashes her to the last enemy champion hit. Her ultimate, Solar Flare, calls down a beam of light that stuns enemies in the center and slows enemies around the edges.
+
+Malphite: A rock golem known for his devastating ultimate, Unstoppable Force, which dashes him forward and knocks up all enemies he hits. This is one of the best engage ultimates in the game. He stacks armor and his Q steals movement speed. His E, Ground Slam, scales with armor. He is simple to play and extremely effective in team fights. Played top lane.
+
+Maokai: A treant tank who excels in team fights with crowd control. His Q, Bramble Smash, knocks back and slows enemies. His W, Twisted Advance, dashes to a target and roots them. His E, Sapling Toss, throws saplings that chase enemies in brush. His ultimate, Nature's Grasp, sends a massive wall of roots across the map that root the first enemies hit. Played jungle or support.
+
+Nautilus: The Titan of the Depths. A heavily armored diving suit support tank. He has the most crowd control of any champion. His passive roots enemies on his first auto attack. His Q, Dredge Line, is a hook that pulls him and the enemy together. His E slows in an area. His ultimate, Depth Charge, sends a shockwave along the ground that knocks up the target and all enemies it passes through. Played support.
+
+Ornn: The Freljordian demigod of the forge. A top lane tank who can buy and upgrade items without returning to base. His passive, Living Forge, lets him craft items anywhere on the map. At level 14 and beyond, he can upgrade one ally's item into a more powerful masterwork version. His W, Bellows Breath, makes him breathe fire and become unstoppable. His ultimate, Call of the Forge God, summons a massive ram that he can headbutt back into enemies for a huge knock-up. One of the best late-game tanks.
+
+Poppy: The Keeper of the Hammer. A yordle tank who counters dashes. Her W, Steadfast Presence, creates a zone around her that stops all enemy dashes and grounds enemies who try to dash through. Her E, Heroic Charge, pins enemies against walls for a stun. Her ultimate, Keeper's Verdict, has two forms: a charged version that launches enemies far away from the fight, and a quick-tap version that knocks them up briefly. Played top or jungle.
+
+Rammus: A rolling armadillo jungle tank who is the hardest counter to auto-attack-based champions. His passive reflects damage to attackers. His Q, Powerball, makes him roll into a ball at high speed. His W, Defensive Ball Curl, grants massive armor and reflects damage. His ultimate, Soaring Slam, makes him leap into the air and slam down, creating tremors. He is extremely effective against full AD team compositions.
+
+Rell: The Iron Maiden. A support tank who manipulates metal. She was reworked in 2023. Her W lets her charge forward or dismount her horse, and she has strong crowd control. Her ultimate, Magnet Storm, pulls all nearby enemies toward her for several seconds. She has armor and magic resist steal on her passive. Played support.
+
+Sejuani: A Freljordian war leader who rides a boar named Bristle. A jungle tank with strong ganking and team fight presence. Her passive grants her a frost armor shield. Her Q, Arctic Assault, is a dash that knocks up enemies. Her W slams in an area for damage. Her E, Permafrost, stuns enemies who have been hit by enough frost abilities from her or her melee allies. Her ultimate, Glacial Prison, throws a bola that stuns the first enemy champion hit and creates a frost zone.
+
+Shen: A ninja tank who protects his allies. His ultimate, Stand United, is a global ability that shields a targeted ally and then teleports Shen to their location. This makes him a split-push champion who can influence fights across the map. His W, Spirit's Refuge, creates a zone where allies dodge all auto attacks. His taunt (E) dashes through enemies and forces them to attack him. Played top lane.
+
+Sion: An undead juggernaut. His passive, Glory in Death, revives him as a zombie for a few seconds after death, where he attacks rapidly. His Q, Decimating Smash, is a channeled knock-up that deals more damage the longer it charges. His ultimate, Unstoppable Onslaught, makes him charge in a direction at increasing speed, knocking up and dealing massive damage to the first enemy champion he hits. He can cancel it early. Played top lane.
+
+Tahm Kench: The River King, a catfish demon. His Q, Tongue Lash, is a long-range skillshot that stuns if the target has three passive stacks. His W, Abyssal Dive, lets him dive underground and appear at a target location, knocking up enemies. His ultimate, Devour, swallows an ally or enemy champion. Swallowing an ally protects them; swallowing an enemy damages and spits them out. Played support or top.
+
+Zac: A green blob from Zaun. A jungle tank with incredible engage range. His E, Elastic Slingshot, charges up and launches him a massive distance, knocking up enemies. His ultimate, Let's Bounce, makes him bounce four times, scooping up enemies and carrying them. His passive, Cell Division, splits him into four blobs when he dies — if the blobs merge, he revives.
+
+FIGHTERS / BRUISERS — Champions who deal damage while being durable.
+
+Aatrox: A Darkin god-warrior. A top lane fighter with a three-part Q, The Darkin Blade, that deals more damage in sweetspot zones at the edges. He heals from all damage dealt, and his ultimate, World Ender, massively increases his healing, gives him movement speed, and makes him grow in size. He is a drain-tank who sustains through fights. One of the most popular top lane champions.
+
+Ambessa: A Noxian warlord and mother of Mel from the Arcane show. Released in November 2024. A top lane fighter with extreme mobility. Her passive, Drakehound's Step, lets her dash after each ability. She fights by weaving abilities with dashes, making her very slippery. She excels at diving into enemy teams. Her ultimate dashes her forward, stunning and pulling an enemy.
+
+Camille: The Steel Shadow. An elite operative from Piltover with blade-legs. Her passive gives her a shield based on the enemy's damage type. Her W, Tactical Sweep, heals and deals percentage health damage. Her E, Hookshot, lets her dash to a wall, then leap to an enemy with a stun. Her ultimate, The Hextech Ultimatum, traps an enemy champion in a zone they cannot escape from. A high-skill cap fighter played top.
+
+Darius: The Hand of Noxus. A top lane juggernaut who dominates melee matchups. His passive, Hemorrhage, stacks a bleed on enemies, and at 5 stacks he gains Noxian Might (massive bonus AD). His ultimate, Noxian Guillotine, deals true damage that scales with bleed stacks and resets on kill. He can chain-dunk an entire team in a fight. His Q, Decimate, heals him when hitting enemies with the blade edge.
+
+Fiora: The Grand Duelist. A top lane duelist who is the best 1v1 champion in the game. Her passive, Duelist's Dance, reveals vitals around enemies — hitting them deals bonus true damage and heals her. Her W, Riposte, blocks ALL incoming damage and crowd control for a moment and stuns enemies if she blocks an immobilizing effect. Her ultimate, Grand Challenge, reveals all four vitals and creates a massive healing zone if she hits them all. A hard champion to master.
+
+Garen: The Might of Demacia. One of the simplest champions. His Q, Decisive Strike, silences and deals bonus damage. His W gives a shield and damage reduction. His E, Judgment, spins to deal damage (like a beyblade). His ultimate, Demacian Justice, deals massive execute damage based on the enemy's missing health — a magic damage nuke from a melee champion. He passively regenerates health out of combat. Great for beginners. Played top.
+
+Gnar: A yordle who transforms. In Mini Gnar form, he is a ranged harasser with boomerang poke and mobility. As he attacks, his Rage bar fills. When full, he transforms into Mega Gnar — a massive tanky beast with crowd control. Mega Gnar's ultimate, GNAR!, slams enemies into walls for a stun. Managing the transformation timing is key. Played top.
+
+Gwen: The Hallowed Seamstress. A top lane AP fighter who came from the Shadow Isles. Her W, Hallowed Mist, creates a zone of mist that makes her untargetable to enemies outside it. Her Q, Snip Snip, deals magic damage that scales with attack speed. Her passive heals her based on damage dealt. She excels at fighting tanks because her abilities deal percentage max health damage.
+
+Hecarim: The Shadow of War. A spectral centaur jungler. His passive converts bonus movement speed into attack damage. His E, Devastating Charge, builds up speed and knocks enemies back on his next attack. His ultimate, Onslaught of Shadows, sends him charging with spectral riders, fearing enemies. He excels at high-speed ganks and team fight diving.
+
+Illaoi: The Kraken Priestess. A top lane juggernaut who summons tentacles. Her E, Test of Spirit, pulls the spirit out of an enemy — damaging the spirit also damages the champion. Her ultimate, Leap of the Goddess, slams the ground and summons a tentacle for each enemy champion hit. In a crowded fight, she can summon 4-5 tentacles that all slam repeatedly. She is nearly unbeatable when enemies fight her inside her tentacle zone.
+
+Irelia: The Blade Dancer. A top/mid lane fighter who wields floating blades. Her Q, Bladesurge, dashes to an enemy and resets on kill or if the target is marked. Her passive stacks attack speed with each ability hit. Her ultimate, Vanguard's Edge, launches blades in a line that create a cage, disarming enemies who pass through. She is extremely mobile when resetting Q on marked or low-health targets. High skill ceiling.
+
+Jax: The Grandmaster at Arms. A top/jungle fighter with a lamppost weapon. His passive, Relentless Assault, stacks attack speed. His Q, Leap Strike, dashes to a target. His W, Empower, is an auto-attack reset. His E, Counter Strike, dodges all auto attacks for a short duration and then stuns nearby enemies. His ultimate, Grandmaster's Might, gives him bonus resistances and empowers every third auto attack. He scales incredibly well into late game and is one of the best duelists.
+
+Kled: A deranged yordle cavalier who rides a cowardly lizard named Skaarl. He has two health bars: one for Kled and one for Skaarl. When Skaarl's health reaches 0, Kled dismounts and becomes a weak ranged champion. By attacking enemies, he gains courage and remounts. His ultimate, Chaaaaarge!!!, sends him and nearby allies charging down a path at extremely high speed. Played top.
+
+Mordekaiser: The Iron Revenant. A top lane AP juggernaut who wields a massive mace. His passive creates a damaging aura around him in extended fights. His Q, Obliterate, smashes his mace forward. His E, Death's Grasp, pulls enemies toward him. His ultimate, Realm of Death, banishes a single enemy champion to a separate dimension for a 1v1, stealing a percentage of their stats. If he kills them in the Death Realm, he keeps the stolen stats until they respawn.
+
+Nasus: The Curator of the Sands. An Egyptian-themed dog god top laner. His Q, Siphoning Strike, gains permanent bonus damage every time it kills a unit (3 stacks per minion, 12 per champion or large monster). This makes him scale infinitely — a Nasus with 500+ stacks deals devastating damage per Q. His W, Wither, is an extreme slow. His ultimate, Fury of the Sands, makes him grow, gain health, and deal percentage health damage in an aura. He is weak early but a monster late.
+
+Olaf: A Viking berserker. His passive gives him attack speed as his health drops. His Q, Undertow, throws an axe that slows and can be picked up to reduce its cooldown. His ultimate, Ragnarok, makes him immune to all crowd control for its duration and gives him bonus attack damage. He is the only champion who can become fully CC-immune on demand. Played top or jungle.
+
+Pantheon: The Artisan of War, a Targonian warrior. His Q, Comet Spear, can be tapped for a quick stab or charged for a long-range throw. His W, Shield Vault, is a point-and-click stun. His E, Aegis Assault, blocks all damage from the front. His ultimate, Grand Starfall, launches him across a long distance and crashes down dealing damage. A strong early-game champion who falls off late. Played top, mid, or support.
+
+Renekton: The Butcher of the Sands, a crocodile warrior. A top lane bully who excels in early and mid game. His abilities are enhanced when he has 50+ Fury (generated by attacking). His Q heals him, his W is a stun, and his E is a double dash that shreds armor. His ultimate, Dominus, gives him bonus health and deals damage in an aura. He is Nasus's brother in the lore and they are rivals.
+
+Riven: The Exile. A top lane fighter with no mana — all abilities are free. She has a three-part Q combo with dashes and knock-up. Her W stuns. Her E is a short dash with a shield. Her ultimate, Blade of the Exile, extends her sword range and unlocks Wind Slash, a ranged execute. Riven is one of the highest skill ceiling champions due to animation canceling — advanced players cancel ability animations to deal damage much faster. Very popular in high elo.
+
+Sett: The Boss. A top lane juggernaut inspired by JoJo's Bizarre Adventure. His passive gives him rapid health regeneration. His W, Haymaker, stores damage taken as Grit, then punches in a direction dealing true damage in the center based on stored Grit. His ultimate, The Show Stopper, grabs an enemy champion and suplexes them into their own team, dealing damage based on the grabbed champion's health. Very satisfying kit.
+
+Trundle: The Troll King. A top lane or jungle fighter who excels against tanks. His Q, Chomp, steals AD from enemies. His W creates a zone of bonus attack and movement speed. His E, Pillar of Ice, summons an ice pillar that slows and displaces enemies (great for blocking paths). His ultimate, Subjugate, steals a large percentage of an enemy's armor and magic resist, making tanks squishy. He is the ultimate anti-tank champion.
+
+Urgot: The Dreadnought. A top lane juggernaut with a shotgun-knee mechanic. His passive fires shotgun blasts from his legs at nearby enemies (each leg has its own cooldown). His W, Purge, makes him auto-attack rapidly at reduced damage. His ultimate, Fear Beyond Death, fires a drill that lodges in an enemy — if they fall below 25% health, he can recast to reel them in and execute them (grinding them into his body). This execution fears all nearby enemies.
+
+Volibear: The Thousand-Pierced Bear, a Freljordian demigod. A top lane or jungle fighter. His passive makes his attacks chain lightning to nearby enemies. His Q, Thundering Smash, makes him run at enemies and stun them on his next attack. His ultimate, Stormbringer, makes him leap to a location, gaining massive size and health, and disabling enemy turrets in the area for a few seconds. He can tower-dive extremely effectively with his ult.
+
+Warwick: A chimera-wolf from Zaun. A beginner-friendly jungler. His Q, Jaws of the Beast, bites and heals him. His W, Blood Hunt, gives him massive movement and attack speed toward low-health enemies (he can smell their blood). His E fears nearby enemies. His ultimate, Infinite Duress, leaps a long distance and suppresses the target while attacking them rapidly. He is the most recommended jungler for new players.
+
+Wukong: The Monkey King, inspired by the Chinese legend. A top lane or jungle fighter. His passive gives him bonus resistances near enemy champions. His W, Warrior Trickster, creates a clone decoy and turns him invisible briefly. His ultimate, Cyclone, spins his staff, knocking up all enemies hit, and can be cast twice. He is great in team fights with the double knock-up.
+
+Yasuo: The Unforgiven. A wind samurai mid/bot lane melee carry. His passive gives him double critical strike chance (so he only needs 50% crit to reach 100%). His Q, Steel Tempest, stabs forward and generates stacks — at 2 stacks, the third Q launches a tornado that knocks up enemies. His W, Wind Wall, blocks ALL enemy projectiles. His ultimate, Last Breath, blinks to any airborne enemy champion and slashes them while suspending them. He can only ult targets knocked up by him or allies. Very popular but difficult. Often banned.
+
+Yone: Yasuo's dead brother, resurrected. A mid/top lane melee carry. His Q is similar to Yasuo's with a knock-up on the third cast. His W deals hybrid damage and gives a shield. His E, Soul Unbound, sends his spirit forward — he fights as a spirit and then snaps back, dealing bonus damage based on damage dealt. His ultimate, Fate Sealed, dashes forward and pulls all enemies hit toward him. A very strong scaling champion. Often played mid.
+
+Yorick: The Shepherd of Souls. A top lane split-push specialist. He summons undead ghouls that fight alongside him. His Q, Last Rites, is an empowered auto that heals and summons a grave. At 3+ graves, his passive spawns Mist Walkers (ghouls). His W, Dark Procession, creates a ring of terrain that traps enemies. His ultimate, Eulogy of the Isles, summons the Maiden of the Mist, a powerful pet that pushes lanes and fights with him. He is the best split-push champion in the game.

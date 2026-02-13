@@ -1,0 +1,65 @@
+League of Legends — All Support Champions
+
+Supports are champions who protect, empower, and enable their team. They share the bot lane with the ADC. Supports are divided into Enchanters (healers/shielders), Engage Tanks (initiators), and Mage Supports (poke/damage).
+
+ENCHANTERS — Healers and shielders who keep allies alive:
+
+Janna: The Storm's Fury. A wind enchanter. Her Q, Howling Gale, charges a tornado that knocks up enemies. Her W, Zephyr, passively gives movement speed and actively damages and slows a target. Her E, Eye Of The Storm, shields an ally and gives them bonus AD while the shield holds. Her ultimate, Monsoon, channels a massive healing aura and pushes all enemies away from her. Perfect for peeling assassins off your ADC.
+
+Lulu: The Fae Sorceress. A yordle enchanter who transforms enemies. Her Q, Glitterlance, fires bolts that slow. Her W, Whimsy, can speed up an ally or polymorph an enemy (turning them into a harmless critter for a few seconds — they can't attack or use abilities). Her E, Help, Pix!, attaches Pix to a target. Her ultimate, Wild Growth, instantly gives an ally a massive health boost and knocks up nearby enemies. She is one of the best protective supports for hypercarry ADCs.
+
+Milio: The Gentle Flame. Released in 2023. A young boy from Ixtal who wields soothing fire. His Q, Ultra Mega Fire Kick, kicks a fireball that knocks back enemies. His W, Cozy Campfire, creates a zone that heals allies and increases their auto-attack range. His E, Warm Hugs, shields an ally and gives movement speed. His ultimate, Breath of Life, heals all nearby allies and cleanses all crowd control effects from them (removes stuns, roots, slows, etc.). He is one of the strongest team fight enchanters.
+
+Nami: The Tidecaller. A water enchanter. Her Q, Aqua Prison, is a bubble that knocks up enemies. Her W, Ebb and Flow, bounces between allies (healing) and enemies (damaging) up to 3 times. Her E, Tidecaller's Blessing, empowers an ally's attacks with bonus damage and slow. Her ultimate, Tidal Wave, sends a massive wave across a long distance, knocking up and speeding up allies it passes through. She has a strong laning phase with good poke and sustain.
+
+Renata Glasc: The Chem-Baroness. Released 2022. A Zaunite business magnate support. Her passive marks enemies and allies consume the mark for bonus damage. Her Q, Handshake, fires a hook that grabs and can fling enemies. Her W, Bailout, gives an ally attack speed and movement speed — if the ally dies during the buff, they revive as a zombie for a few seconds and fully revive if they get a takedown. Her ultimate, Hostile Takeover, sends a cloud of chemicals that causes enemies to go berserk, attacking their own allies with increased attack speed. One of the most unique ultimates.
+
+Seraphine: The Starry-Eyed Songstress. A musical enchanter. Her passive echoes every third ability cast. Her Q is a damage AoE. Her W, Surround Sound, shields and heals nearby allies (heal requires echo). Her E, Beat Drop, slows enemies — hitting slowed enemies roots them, hitting rooted enemies stuns them. Her ultimate, Encore, sends a wave of sound that charms enemies and extends range when it passes through allies or enemies. She can be played support, mid, or bot carry.
+
+Sona: The Maven of the Strings. A musical enchanter with aura-based abilities. Her Q, Hymn of Valor, damages nearby enemies and empowers her next auto. Her W, Aria of Perseverance, heals her and a nearby wounded ally. Her E, Song of Celerity, gives movement speed to nearby allies. Her passive, Power Chord, empowers every third ability cast with a bonus auto-attack effect. Her ultimate, Crescendo, fires a wave that stuns all enemies hit. She is simple but scales well into late game.
+
+Soraka: The Starchild. The quintessential healer. Her Q, Starcall, hits enemies and heals Soraka if it lands. Her W, Astral Infusion, heals an ally at the cost of Soraka's own health. Her E, Equinox, creates a zone of silence — enemies inside can't cast abilities, and it roots after a delay. Her ultimate, Wish, heals ALL allied champions globally regardless of distance. She is the strongest single-target healer in the game and can save allies anywhere on the map.
+
+Yuumi: The Magical Cat. A controversial enchanter who attaches to allies. Her W, You and Me!, lets her attach to an allied champion — while attached, she is untargetable and follows the ally, sharing her stats and casting abilities from their position. Her Q fires a guided missile. Her E heals the attached ally. Her ultimate, Final Chapter, fires waves that root enemies hit by 3 waves. She is considered frustrating to play against because she can't be targeted while attached. She was heavily nerfed and reworked.
+
+ENGAGE / TANK SUPPORTS — Champions who start fights and lock down enemies:
+
+Alistar: The Minotaur. A support tank with the iconic Headbutt (W) + Pulverize (Q) combo — he knocks an enemy into the air by dashing and slamming. His E, Trample, deals damage around him and stuns after stacking. His ultimate, Unbreakable Will, reduces all incoming damage by 55% for 7 seconds. One of the best dive supports.
+
+Blitzcrank: The Great Steam Golem. Famous for his Q, Rocket Grab, a hook that grabs an enemy and pulls them to Blitzcrank. Landing one hook can win a fight or even the game. His E, Power Fist, knocks up the grabbed target. His W gives movement speed. His ultimate, Static Field, silences and damages nearby enemies. His hook threat creates a zone of fear — enemies play differently just because Blitzcrank exists.
+
+Braum: The Heart of the Freljord. A tanky support who protects allies with a shield. His passive, Concussive Blows, stuns enemies after 4 hits from Braum and his allies. His Q, Winter's Bite, throws ice and applies the first stack. His W, Stand Behind Me, dashes to an ally and gives them bonus resistances. His E, Unbreakable, raises his shield, blocking the first projectile completely and reducing subsequent projectile damage. His ultimate, Glacial Fissure, slams the ground creating a long knock-up.
+
+Leona: Covered in the tanks file. The most aggressive engage support with multiple stuns and crowd control.
+
+Nautilus: Covered in the tanks file. Has the most crowd control of any champion — passive root, Q hook, E slow, R knock-up.
+
+Rakan: The Charmer. An enchanter/engage hybrid played alongside Xayah (his lover). His passive gives him a shield when near Xayah. His Q heals if it hits an enemy and he touches an ally. His W, Grand Entrance, dashes to a location and knocks up enemies. His E, Battle Dance, dashes to an ally and shields them — has extended range if dashing to Xayah. His ultimate, The Quickness, gives him massive movement speed and charms the first enemy he touches, letting him dash through an entire team charming everyone. The fastest engage in the game.
+
+Rell: Covered in the tanks file. A metal-manipulating support who steals armor/MR and has strong engage with her ultimate pulling enemies toward her.
+
+Thresh: The Chain Warden. One of the most popular supports ever. His Q, Death Sentence, hooks an enemy and can pull himself to them. His W, Dark Passage, throws a lantern that shields an ally and lets them click it to dash to Thresh — this saves allies from danger uniquely. His E, Flay, pushes or pulls nearby enemies. His ultimate, The Box, creates a pentagon of walls that slow and damage enemies who pass through. He collects souls from dead units that permanently increase his armor and AP. The ultimate playmaking support.
+
+MAGE SUPPORTS — Damage-oriented supports who poke and zone enemies:
+
+Bard: The Wandering Caretaker. A cosmic spirit with a unique roaming playstyle. His passive spawns chimes across the map that grant movement speed, mana, and empower his auto attacks when collected. His Q, Cosmic Binding, stuns if it hits an enemy and then hits a wall or second enemy. His W, Caretaker's Shrine, places healing shrines that power up over time. His E, Magical Journey, creates a portal through any terrain that both allies and enemies can use. His ultimate, Tempered Fate, puts all champions, turrets, and minions in a targeted area into stasis (frozen in time — invulnerable but unable to act). One of the most creative champions.
+
+Brand: Covered in the mages file. A fire mage support who deals massive AoE damage with bouncing ultimate and passive detonations.
+
+Lux: Covered in the mages file. A light mage support with long-range root (Q), shield (W), and laser ultimate.
+
+Morgana: Covered in the mages file. An anti-CC support with 3-second root (Q) and Black Shield (E) that blocks all crowd control.
+
+Pyke: Covered in the assassins file. An assassin support with hook, stealth, and an execute ultimate that gives full kill gold to both Pyke and the assisting ally.
+
+Senna: The Redeemer. Lucian's wife, a marksman/support hybrid. She collects Mist from dead units and champions, gaining permanent bonus range, AD, and critical strike chance. She can build as an ADC or a support and scales infinitely. Her Q, Piercing Darkness, heals allies and damages enemies in a line. Her W, Last Embrace, roots after a delay. Her E, Curse of the Black Mist, makes her and nearby allies into wraiths (camouflaged). Her ultimate, Dawning Shadow, fires a global beam that shields all allies hit and damages all enemies hit.
+
+Swain: Covered in the mages file. A battle mage support who pulls crowd-controlled enemies with his passive and drain-tanks with his ultimate.
+
+Vel'Koz: Covered in the mages file. An artillery mage support with long-range poke and true damage passive.
+
+Xerath: Covered in the mages file. An artillery mage support with extreme range poke and long-range snipe ultimate.
+
+Zilean: The Chronokeeper. A time mage support. His Q, Time Bomb, places bombs that stun if two are on the same target. His W, Rewind, reduces his Q cooldown instantly. His E, Time Warp, massively speeds up an ally or slows an enemy. His ultimate, Chronoshift, puts a buff on an ally champion — if they die within the duration, they revive after a short stasis with a large health amount. This ult is one of the most frustrating abilities to play against.
+
+Zyra: Covered in the mages file. A plant mage support who creates plants that attack enemies and deals surprising AoE damage.

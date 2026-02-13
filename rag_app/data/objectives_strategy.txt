@@ -1,0 +1,107 @@
+League of Legends — Map Objectives and Strategy (Season 2025)
+
+The Summoner's Rift map is split into two mirrored halves by a river running diagonally. Each team has a base (nexus), three lanes (top, mid, bot), and a jungle between lanes. Understanding and controlling map objectives is key to winning.
+
+TURRETS (TOWERS):
+Each lane has 3 turrets per team plus 2 Nexus turrets (11 total per team). Turrets attack enemies in range, dealing increasing damage the longer they target you. They prioritize minions but switch to champions who attack allied champions under the turret ("turret aggro").
+
+Outer Turrets: The first turret in each lane. Worth 250 gold (split among nearby teammates) plus 150 bonus gold for First Blood tower (the first turret destroyed in the game across all lanes). Outer turrets have Fortification for the first 5 minutes, giving them bonus armor and MR.
+
+Inner Turrets: The second turret in each lane. Slightly tankier. Cannot be attacked until the outer turret in that lane is destroyed.
+
+Inhibitor Turrets: The third and final lane turret. Very tanky. Protects the inhibitor behind it.
+
+Inhibitors: Not a turret, but a structure behind each inhibitor turret. When destroyed, the opposing team's minions in that lane become Super Minions — much stronger, tankier minions that push the lane hard. Inhibitors respawn after 5 minutes. Destroying all 3 inhibitors causes Super Minions to spawn in every lane, making the enemy base almost indefensible.
+
+Nexus Turrets: Two turrets side by side in front of the Nexus. Both must be destroyed before the Nexus can be attacked.
+
+Nexus: Destroying the enemy Nexus wins the game. It has a lot of health but no defense once both Nexus turrets are down.
+
+JUNGLE CAMPS:
+The jungle between lanes contains neutral monster camps that give gold and experience when killed. Junglers clear these camps as their primary source of income. Each team's jungle has:
+
+- Blue Sentinel (Blue Buff): Grants a buff that gives mana regeneration and ability haste for 2 minutes. Usually given to the jungler early, then to mages later.
+- Red Brambleback (Red Buff): Grants a buff that makes auto attacks slow enemies and deal bonus burn damage. Usually taken by the jungler or ADC.
+- Gromp, Wolves, Raptors, Krugs: Standard camps for gold and XP. Krugs give the most gold but take the longest to clear.
+- Rift Scuttler (Scuttle Crab): In the river, non-aggressive. Killing it gives gold, XP, a movement speed shrine, and vision of that river area. Two spawn (one near each objective pit). They are often contested between junglers.
+
+DRAGON (DRAKE):
+Dragons spawn in the Dragon Pit in the bottom side of the river. The first dragon spawns at 5:00 and respawns 5 minutes after being slain. Dragons are the most important scaling objective in the game.
+
+There are 6 elemental dragon types, and each game randomly selects which elements appear:
+
+Infernal Drake: Grants bonus AD and AP to the whole team. The most directly offensive dragon. Infernal Rift terrain changes add blast cones and opens up walls in the jungle, creating more aggressive map dynamics.
+
+Mountain Drake: Grants bonus armor and magic resist. The defensive dragon. Mountain Rift terrain creates rock walls that narrow jungle paths, making ambushes easier but limiting escape routes.
+
+Ocean Drake: Grants health regen. Ocean Rift terrain creates honeyfruit plants and bushes near the river, providing more sustain and hiding spots.
+
+Cloud Drake: Grants bonus movement speed and Ultimate ability haste. Cloud Rift adds wind tunnels in the jungle that boost movement speed when walking through them.
+
+Hextech Drake: Grants ability haste and attack speed. Hextech Rift adds Hextech Gates (portals) across the map that instantly teleport you between linked locations.
+
+Chemtech Drake: Grants bonus damage when below a health threshold. Chemtech Rift creates zones of Chemtech gas that give camouflage (enemies can only see you up close).
+
+DRAGON SOUL:
+After one team kills their 4th dragon (of any type), they receive the Dragon Soul based on the element of the map's dominant dragon (the 3rd dragon that spawns determines the element). Dragon Soul is a permanent, powerful team-wide buff:
+
+- Infernal Soul: Abilities and attacks create an AoE explosion around the target.
+- Mountain Soul: Gain a massive shield when out of combat.
+- Ocean Soul: Dealing damage heals you and restores mana.
+- Cloud Soul: Abilities gain massively reduced cooldowns after casting Ultimate.
+- Hextech Soul: Auto attacks and abilities chain lightning to nearby enemies.
+- Chemtech Soul: Gain a burst of tenacity and healing when dropping low.
+
+Dragon Soul often decides games in competitive play. Teams will fight extremely hard over the 4th dragon.
+
+ELDER DRAGON:
+After one team obtains Dragon Soul, the Elder Dragon replaces all future dragon spawns. Elder Dragon is much harder to kill. It grants the Elder Dragon buff, which burns enemies you damage and EXECUTES (instantly kills) any enemy champion you bring below 20% health. This buff is a massive win condition and usually forces the enemy team to fight or lose the game.
+
+BARON NASHOR:
+Baron Nashor spawns in the Baron Pit on the top side of the river at 20:00. It is the most powerful neutral monster and requires multiple team members to kill safely. It has many AoE attacks and debuffs.
+
+Killing Baron grants Hand of Baron buff to all living team members for 3 minutes:
+- Empowers nearby minions massively (they become larger, tankier, and deal more damage)
+- Grants bonus AD and AP scaling with game time
+- Minion empowerment is the key part — with Baron buff, your minion waves can siege turrets much more effectively
+- Baron buff can single-handedly break open a stalled game
+
+Baron is a common fight trigger. Teams will contest Baron aggressively because giving it up for free can lose the game. Baron respawns 6 minutes after being killed.
+
+VOID GRUBS (VOIDGRUBS):
+New objective added in Season 2024. Void Grubs spawn in the Baron Pit before Baron Nashor (they appear at 5:00 and can be killed until they are replaced by Baron at 20:00). They spawn in batches of 3.
+
+Killing Void Grubs gives you stacks of Hunger of the Void. Each stack summons a Voidmite to attack turrets when you attack them, dealing bonus damage. At 6 stacks, the effect is massively enhanced and your Voidmites become much larger and more damaging. This makes Void Grubs extremely valuable for teams that want to push turrets and end early.
+
+RIFT HERALD (HERALD):
+Rift Herald spawns in the Baron Pit at 14:00 (after Void Grubs have been available). A second Rift Herald can spawn at 19:30 before Baron replaces it at 20:00.
+
+Killing Rift Herald drops the Eye of the Herald, which one player can pick up. Using it summons Rift Herald on a lane, where she charges toward the nearest enemy turret and headbutts it for massive damage (about 2000-3000 damage, often enough to destroy a turret plate or most of a turret). Rift Herald is excellent for accelerating your lead in the early-to-mid game.
+
+ATAKHAN (NEW IN SEASON 2025):
+Atakhan, the Corruptor of Worlds, is a new powerful epic monster added in Season 2025. He spawns after 20:00 on one side of the map and comes in two forms:
+
+Atakhan, Devourer: Appears if there have been fewer kills in the game. Slaying him gives a massive team-wide gold and stats buff. He represents the reward for calculated, strategic play.
+
+Atakhan, Ruiner: Appears if there have been many kills. He is more combat-focused and grants a buff related to combat prowess. He rewards aggressive, fight-heavy gameplay.
+
+Atakhan represents Riot's design philosophy of making every game feel dynamic and providing alternative paths to victory beyond just Dragon and Baron control.
+
+MAP STRATEGY CONCEPTS:
+
+Wave Management: Controlling how minion waves push. Key techniques include Freezing (keeping the wave near your turret so enemies have to overextend to farm), Slow Pushing (building up a large wave to dive or rotate), and Shoving (quickly killing the wave to create pressure or roam).
+
+Split Pushing: Sending one strong duelist (like Fiora, Tryndamere, Jax) to push a side lane while the rest of the team groups elsewhere. This forces the enemy team to decide whether to send someone to stop the split pusher (weakening their team fight) or group 5v4 and risk losing turrets.
+
+Vision Control: Using Stealth Wards (from trinkets or support items, last 90-120 seconds), Control Wards (75 gold, visible but disable and reveal enemy wards), and Farsight Alteration (blue trinket, long range but fragile) to track enemy positions and secure objectives. Good vision means you can make informed decisions about when to fight and when to avoid.
+
+Roaming: Leaving your lane to help another lane. Mid laners and supports are the most common roamers. A successful roam can get kills, take turrets, or secure objectives. The trade-off is losing minion gold and XP in your own lane.
+
+Team Compositions: The 5 champions your team picks should ideally work well together. Common team comp archetypes:
+- Teamfight: Champions with strong AoE abilities (Orianna, Amumu, Miss Fortune) who want to group and win 5v5 fights.
+- Pick: Champions with strong catch potential (Thresh hook, Ahri charm, Pyke) who want to find isolated enemies and kill them before objectives.
+- Split Push: Strong duelist(s) in side lanes with team holding mid. Requires good map play.
+- Poke: Long range abilities to whittle enemies down before fighting (Jayce, Xerath, Nidalee).
+- Dive/Engage: Champions who can hard engage and kill the backline (Malphite, Leona, Zed).
+
+Objective Priority: Generally, the priority is Nexus > Inhibitor > Baron/Elder > Dragon Soul point > Turrets > Rift Herald > Dragon > Void Grubs > Farm. But this changes based on game state, team comps, and power spikes.

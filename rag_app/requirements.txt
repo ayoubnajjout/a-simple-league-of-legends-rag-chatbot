@@ -1,0 +1,8 @@
+sentence-transformers
+chromadb
+streamlit
+langchain
+langchain-community
+langchain-huggingface
+langchain-chroma
+langchain-openai

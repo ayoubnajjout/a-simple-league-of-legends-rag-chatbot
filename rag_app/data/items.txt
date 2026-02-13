@@ -1,0 +1,100 @@
+League of Legends — Items and Build Paths (Season 2025)
+
+Items are purchased with gold in the shop at your team's fountain. Gold is earned by last-hitting minions (~14-21 gold per minion), killing champions (300 gold base), destroying turrets (varies), and taking objectives. A full build typically costs 12,000-16,000 gold.
+
+Season 2024-2025 Item System:
+Mythic items were removed in the Season 2024 item overhaul. Previously, each champion had to build one Mythic item that gave unique passive bonuses to all other Legendary items. Now all completed items are Legendary tier and can be purchased in any order. This gives players much more flexibility to adapt their builds to each game.
+
+FIGHTER / BRUISER ITEMS:
+
+Trinity Force (3,333g): Gives attack damage, ability haste, attack speed, and health. Passive Spellblade empowers auto attacks after using abilities. Stacks bonus movement speed and AD on hit. The jack-of-all-trades item for fighters like Jax, Camille, and Irelia.
+
+Black Cleaver (3,000g): Gives AD, health, and ability haste. Auto attacks stack armor reduction (up to 30%) on enemies. When fully stacked, grants bonus movement speed. Essential against tanks. Good on champions who attack rapidly like Darius and Riven.
+
+Sterak's Gage (3,100g): Gives AD and health. Passive Lifeline triggers a massive shield when you take damage that would bring you below 30% health. The shield scales with bonus health. Core survivability item for bruisers.
+
+Death's Dance (3,300g): Gives AD, ability haste, and armor. Passive stores a portion of incoming damage and deals it as a bleed over time instead of instantly. Getting a takedown cleanses the remaining bleed. This lets fighters survive burst damage and heal through fights.
+
+Spear of Shojin (3,400g): Gives AD, health, and ability haste. Passive increases ability damage based on bonus AD after using 3 different abilities in sequence. Great on combo-heavy champions like Riven, Renekton, and Jax.
+
+Ravenous Hydra (3,300g): Gives AD, ability haste, and omnivamp (heals from all damage). Auto attacks and abilities splash damage to nearby enemies. Great for split-pushing fighters who need waveclear and sustain.
+
+Sundered Sky (3,100g): Gives AD, health, and ability haste. The first auto attack against each champion heals and deals bonus damage (based on target's max health). Replaced the old Divine Sunderer. Good against tanky teams.
+
+Blade of the Ruined King (3,200g): Gives AD, attack speed, and lifesteal. Auto attacks deal bonus damage based on the target's current health (great against tanks). Active/passive slows the target and steals movement speed. Core on Irelia, Viego, and on-hit fighters.
+
+MAGE / AP ITEMS:
+
+Rabadon's Deathcap (3,600g): The most expensive AP item. Gives 130 AP plus a unique passive that increases total AP by 35%. This is the biggest damage spike for mages. Usually built as a second or third item. Mandatory on every mage eventually.
+
+Void Staff (2,800g): Gives AP and 40% magic penetration. This is the anti-magic-resist item — if enemies are building MR, Void Staff lets you punch through it. Usually paired with Sorcerer's Shoes for maximum pen.
+
+Zhonya's Hourglass (3,250g): Gives AP, armor, and ability haste. Active ability puts you in Stasis for 2.5 seconds — you are invulnerable and untargetable but cannot move or act. One of the most important items in the game. Saves mages from assassins and lets you buy time for ability cooldowns. Also essential on champions who dive into enemy teams like Kennen and Morgana.
+
+Luden's Companion (2,850g): Gives AP, mana, ability haste, and magic penetration. Passive fires additional bolts when you damage enemies with abilities. A core burst mage item for champions who want to one-shot squishies.
+
+Shadowflame (3,000g): Gives AP and health. Passive deals bonus damage to low-health enemies (like a mini execute). The damage increases the lower the enemy's health is. Good on burst mages who want to finish off targets.
+
+Stormsurge (2,900g): Gives AP, movement speed, and magic pen. When you deal a burst of damage, Stormsurge marks the enemy and after a delay detonates for bonus magic damage and gives you movement speed. Good on assassin mages like Fizz, LeBlanc, and Akali.
+
+Banshee's Veil (2,600g): Gives AP, MR, and ability haste. Passive gives a spell shield that blocks the first enemy ability (refreshes after not taking damage for a while). Protects mages against pick champions like Blitzcrank hooks.
+
+Cryptbloom (2,850g): Gives AP, ability haste, and magic penetration. When you get a takedown, you heal nearby allies for a percentage of your AP. A utility option for mages who want to help their team survive.
+
+MARKSMAN / ADC ITEMS:
+
+Infinity Edge (3,400g): The iconic ADC item. Gives AD and 25% crit chance. Passive: when you have 60% or more critical strike chance, your critical strikes deal bonus damage (increases crit damage from 175% to 210%). This is the biggest ADC power spike but requires other crit items first.
+
+Kraken Slayer (3,100g): Gives AD, attack speed, and crit chance. Every third auto attack deals bonus true damage. The anti-tank ADC item. Core on DPS-focused ADCs like Vayne, Kog'Maw, and Jinx.
+
+Rapid Firecannon (2,800g): Gives attack speed, crit chance, and movement speed. Charges up while moving, and when fully charged, your next auto attack has extended range and deals bonus magic damage. Good for safely poking from further away.
+
+Lord Dominik's Regards (3,000g): Gives AD, crit chance, and 35% armor penetration. Also deals bonus damage to enemies with more max health than you. The anti-tank ADC item when enemies stack armor.
+
+Phantom Dancer (2,800g): Gives attack speed, crit chance, and movement speed. Passive gives stacking movement speed and ghosting (walking through units) during combat. Helps ADCs kite and reposition in fights.
+
+Bloodthirster (3,400g): Gives AD, crit chance, and 18% lifesteal. Passive creates an overshield from excess lifesteal healing (up to about 50-350 health). The main lifesteal option for ADCs who want sustain.
+
+Navori Flickerblade (2,600g): Gives AD, crit chance, and ability haste. Passive reduces basic ability cooldowns when you crit. Good on ability-heavy ADCs like Lucian and Xayah.
+
+TANK ITEMS:
+
+Heartsteel (3,000g): Gives health, ability haste, and health regen. Every 30 seconds, your next auto attack against a champion deals bonus damage based on your max health AND permanently increases your max health. This stacks infinitely. Over a long game, tanks can gain 1000+ bonus health. Core on Cho'Gath, Sion, and other health-stacking tanks.
+
+Jak'Sho, The Protean (3,200g): Gives health, armor, and magic resist. In combat, you gain stacking bonus armor and MR. At max stacks, you deal magic damage around you and heal. The versatile tank item that works against both AD and AP damage.
+
+Thornmail (2,450g): Gives armor and health. Reflects damage to enemies who auto attack you. Applies Grievous Wounds (reduces enemy healing by 40%) when they hit you. Core against champions who rely on auto attacks and lifesteal, like ADCs and Aatrox.
+
+Randuin's Omen (2,700g): Gives armor and health. Active slows nearby enemies. Passive reduces incoming critical strike damage. The anti-ADC tank item. Buy this against fed marksmen.
+
+Hollow Radiance (2,800g): Gives health, MR, and ability haste. Creates a damaging aura around you and a wave of flame when you immobilize an enemy. A tank item that adds damage in team fights.
+
+Force of Nature (2,800g): Gives health, MR, and movement speed. Taking magic damage stacks a buff that gives bonus movement speed and magic damage reduction. The anti-mage tank item. Buy this against heavy AP teams.
+
+Warmog's Armor (3,000g): Gives massive health. Passive: when out of combat for a few seconds, rapidly regenerate to full health. This lets tanks stay on the map forever without recalling. Requires 1100 bonus health to activate.
+
+BOOTS:
+
+Berserker's Greaves (1,100g): Attack speed. For ADCs and attack speed fighters.
+Sorcerer's Shoes (1,100g): Magic penetration. For mages.
+Plated Steelcaps (1,100g): Armor and auto attack damage reduction. Against AD heavy teams.
+Mercury's Treads (1,100g): Magic resist and tenacity (reduces CC duration by 30%). Against AP and CC heavy teams.
+Ionian Boots of Lucidity (900g): Ability haste and summoner spell haste. For ability-focused champions.
+Boots of Swiftness (900g): Enhanced movement speed and slow resistance. For champions who need to stick to targets.
+Symbiotic Soles (900g): A newer boot option that gives adaptive stats based on your build. Flexible choice.
+
+SUPPORT ITEMS:
+
+World Atlas (400g): The starting support item. Generates gold passively and through poking enemies or killing minions near your ADC. At 500 gold generated, it automatically upgrades and provides free Stealth Wards. It eventually transforms into a fully upgraded version at 1000 gold generated, providing more wards.
+
+Zeke's Convergence (2,200g): Gives armor, MR, ability haste, and health. When you immobilize an enemy near your marked ally (ADC), they get bonus damage on attacks. A great item for engage supports.
+
+Knight's Vow (2,200g): Gives health, ability haste, and armor. Passive redirects a percentage of damage your marked ally takes to you instead. Protects your ADC by literally taking hits for them.
+
+Locket of the Iron Solari (2,200g): Gives armor, MR, and ability haste. Active shields all nearby allies for a few seconds. The best anti-burst team fight support item.
+
+Redemption (2,300g): Gives health, mana regen, ability haste. Active calls down a beam after a delay that heals allies and damages enemies in a large area. Can be used from very long range or even while dead. Great in team fights.
+
+Staff of Flowing Water (2,300g): Gives AP, mana regen, and ability haste. When you heal or shield an ally, both you and the ally gain AP and ability haste. Core on enchanter supports.
+
+Ardent Censer (2,300g): Gives AP, mana regen, and ability haste. When you heal or shield an ally, they gain bonus attack speed and their attacks deal bonus magic damage. Perfect for enchanters supporting attack speed ADCs like Jinx, Kog'Maw, and Vayne.
